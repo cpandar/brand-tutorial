@@ -8,6 +8,14 @@ parameters:
 
 # node-specific parameters
 nodes:
+  - name: signal_visualizer
+    nickname: signal_visualizer
+    module: ../brand-modules/brand-monitor
+    run_priority: 10
+    parameters:
+      log: INFO
+      port: 8765
+
   - name: display_centerOut
     nickname: display_centerOut
     module: ../brand-modules/cursor-control
