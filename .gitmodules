@@ -10,3 +10,6 @@
 	path = brand-modules/brand-simulator
 	url = git@github.com:brandbci/brand-simulator.git
 	branch = main
+[submodule "brand-modules/brand-signal-visualizer"]
+	path = brand-modules/brand-signal-visualizer
+	url = git@github.com:cpandar/brand-signal-visualizer.git
